@@ -1,8 +1,4 @@
 START
- READ number1
- READ number2
- READ number3
-SET sum = 0;
 sum = number1 + number2 + number3
 print sum
 END
